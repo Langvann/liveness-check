@@ -1,0 +1,12 @@
+id	url	kategori	http_status	svar_url	melding
+	finnes-ikke.invalid	DNS-feil			[Errno -2] Name or service not known
+	ingen-nettside.invalid	DNS-feil			[Errno -2] Name or service not known
+	negativ-test.invalid	DNS-feil			[Errno -2] Name or service not known
+	dette-domenet-finnes-ikke.no	DNS-feil			[Errno -2] Name or service not known
+	example.com	Svarer	200	https://example.com	HTTP-svar mottatt
+	ntnu.no	Svarer	200	https://www.ntnu.no/	HTTP-svar mottatt
+	regjeringen.no	Svarer	200	https://www.regjeringen.no/no/id4/	HTTP-svar mottatt
+	nrk.no	Svarer	200	https://www.nrk.no/	HTTP-svar mottatt
+	nb.no	Svarer	200	https://www.nb.no/	HTTP-svar mottatt
+	stortinget.no	Svarer	200	https://stortinget.no	HTTP-svar mottatt
+	uio.no	Svarer	200	https://www.uio.no/	HTTP-svar mottatt

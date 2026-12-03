@@ -1,0 +1,14 @@
+# Sju vanlige domener. Faktisk tilgjengelighet avhenger av nettverk og nettsted.
+nb.no
+regjeringen.no
+stortinget.no
+uio.no
+ntnu.no
+nrk.no
+example.com
+dette-domenet-finnes-ikke.no
+
+# Tre negative eksempler: .invalid skal ikke kunne slås opp i offentlig DNS.
+finnes-ikke.invalid
+ingen-nettside.invalid
+negativ-test.invalid
